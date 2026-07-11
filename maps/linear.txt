@@ -1,0 +1,8 @@
+nb_drones: 2
+start_hub: start 0 0 [color=green]
+end_hub: end 3 0 [color=yellow]
+hub: a 1 0 [color=blue]
+hub: b 2 0 [color=cyan]
+connection: start-a
+connection: a-b
+connection: b-end

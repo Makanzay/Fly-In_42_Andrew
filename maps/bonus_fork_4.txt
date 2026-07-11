@@ -1,0 +1,13 @@
+nb_drones: 4
+start_hub: start 0 0 [color=green]
+end_hub: end 4 0 [color=yellow]
+hub: a1 1 1 [zone=priority color=green]
+hub: a2 2 1 [color=blue]
+hub: b1 1 -1 [color=cyan]
+hub: b2 2 -1 [color=magenta]
+connection: start-a1
+connection: a1-a2
+connection: a2-end
+connection: start-b1
+connection: b1-b2
+connection: b2-end
